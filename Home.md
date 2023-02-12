@@ -7,4 +7,6 @@
 * Kyle Cordez - cordez
 * Harjot Singh - harjot5
 
-Project Part 2 Deliverables
+
+**Project Part 2 Deliverables:**
+
