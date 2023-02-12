@@ -9,4 +9,5 @@
 
 
 **Project Part 2 Deliverables:**
+https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows
 
