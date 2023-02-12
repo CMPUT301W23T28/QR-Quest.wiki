@@ -3,7 +3,7 @@
 Ishan Kashyap - ikashyap
 Inioluwa Adeniyi - inioluwa
 Adnan Nadeer - nadeer
-Shadab Muhtasim Haque - shadab
+Muhtasim Haque Shadab - shadab
 Kyle Cordez - cordez
 Harjot Singh - harjot5
 
