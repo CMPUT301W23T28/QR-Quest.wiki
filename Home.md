@@ -1,5 +1,5 @@
 **Team Members:**
 
-Ishan Kashyap: ikashyap
+Ishan Kashyap - ikashyap
 
 Project Part 2 Deliverables
