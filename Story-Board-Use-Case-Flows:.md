@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/74380223/218337351-0a5398d9-bfb4-486d-adef-04c5b4268c64.png)
+[301 Story Sequence.pdf](https://github.com/CMPUT301W23T28/QR-Quest/files/10717320/301.Story.Sequence.pdf)
