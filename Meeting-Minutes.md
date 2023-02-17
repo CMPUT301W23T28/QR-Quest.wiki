@@ -4,6 +4,7 @@ Meeting held on 07/02/2023 with TA Shaoyu Tang
 * Reviewed partial UI mock-ups.
 * Established the work distribution for Part 2 of the project.
 
+
 Meeting held on 14/02/2023 with TA Shaoyu Tang
 * Walked through the major tasks completed for this part of the project, guiding through the sections present on GitHub Project Board and Wiki.
 * Each member individually reported their contributions and work done for this part of the prject.
