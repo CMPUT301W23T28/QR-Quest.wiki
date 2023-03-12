@@ -15,3 +15,10 @@
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups)
 * [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards)
 * [Meeting Minutes](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Meeting-Minutes)
+
+**Project Part 3 Deliverables:**
+
+* UML
+* [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups)
+* CRC Cards
+
