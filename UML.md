@@ -1,1 +1,1 @@
-![exported_from_idea drawio](https://user-images.githubusercontent.com/68474810/224664910-c7bd875e-4352-4a22-b4fd-ddd0fce991e1.png)
+![exported_from_idea drawio (1)](https://user-images.githubusercontent.com/68474810/224764790-b047d1c2-09f2-44b0-a767-e42c139c64a4.png)
