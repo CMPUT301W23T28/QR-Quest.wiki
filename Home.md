@@ -19,7 +19,7 @@
 **Project Part 3 Deliverables:**
 
 * UML
-* [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows)
+* [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-2.0)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups)
 * CRC Cards
 * Java Docs
