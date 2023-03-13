@@ -7,7 +7,7 @@
 * Kyle Cordez - cordez
 * Harjot Singh - harjot5
 
-**Team Members:**
+**Meeting Minutes**
 * [Meeting Minutes](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Meeting-Minutes)
 
 **Project Part 2 Deliverables:**
