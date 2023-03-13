@@ -24,3 +24,4 @@
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-2.0)
 * [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards-2.0)
 * [Java Docs](file:///C:/Users/Adnan/OneDrive/Desktop/New%20folder/com/example/qr_quest/package-summary.html)
+[Java Docs](file://C:/Users/Adnan/OneDrive/Desktop/New%20folder/com/example/qr_quest/package-summary.html)
