@@ -13,7 +13,7 @@
 * [Project (QR Quest)](https://github.com/orgs/CMPUT301W23T28/projects/2)
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups)
-* [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards-2.0)
+* [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards)
 * [Meeting Minutes](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Meeting-Minutes)
 
 **Project Part 3 Deliverables:**
@@ -21,6 +21,6 @@
 * UML
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-2.0)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-2.0)
-* CRC Cards
+* [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards)
 * Java Docs
 
