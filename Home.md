@@ -21,6 +21,6 @@
 * UML
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups)
-* [CRC Cards](https://docs.google.com/document/d/1W1sIfITf0PTca-d57K-C4retJ7GhDKZEqkrVYk7glgU/edit)
+* CRC Cards
 * Java Docs
 
