@@ -19,7 +19,7 @@
 
 **Project Part 3 Deliverables:**
 
-* [Project Board)](https://github.com/orgs/CMPUT301W23T28/projects/2)
+* [Project Board](https://github.com/orgs/CMPUT301W23T28/projects/2)
 * [UML](https://github.com/CMPUT301W23T28/QR-Quest/wiki/UML)
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-2.0)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-2.0)
