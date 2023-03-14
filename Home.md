@@ -7,7 +7,7 @@
 * Kyle Cordez - cordez
 * Harjot Singh - harjot5
 
-**Meeting Minutes**
+**Meeting Minutes:**
 * [Meeting Minutes](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Meeting-Minutes)
 
 **Project Part 2 Deliverables:**
@@ -19,6 +19,7 @@
 
 **Project Part 3 Deliverables:**
 
+* [Project (QR Quest)](https://github.com/orgs/CMPUT301W23T28/projects/2)
 * [UML](https://github.com/CMPUT301W23T28/QR-Quest/wiki/UML)
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-2.0)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-2.0)
