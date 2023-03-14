@@ -25,3 +25,11 @@
 * Walked through the major technical progress completed for this sprint of the project and did a short demo.
 * Each member individually reported their contributions and work done for this sprint of the project and the rest were spoken for.
 * Discussed the potential stories that were planned to be taken on and completed in time for part 3.
+
+
+# Meeting held on 14/03/2023 with TA Shaoyu Tang
+* Walked through the major tasks completed for this part of the project, guiding through the sections present on GitHub Project Board and Wiki.
+* Each member individually reported their contributions and work done for this part of the project.
+* Discussed the potential stories that were planned to be taken on for the next 2 sprints(4 weeks).
+* Was given an overview into what was desired to be seen from his side regarding progress throughout the rest of the project and how to proceed with it.
+* Established the work distribution for Part 4 of the project.
