@@ -24,4 +24,13 @@
 * [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-2.0)
 * [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-2.0)
 * [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards-2.0)
-* [Java Docs](https://cmput301w23t28.github.io/QR-Quest/)
+* Java Docs(Latest updated in Part 4)
+
+**Project Part 4 Deliverables:**
+
+* [Project Board](https://github.com/orgs/CMPUT301W23T28/projects/2)
+* [UML]()
+* [Story Board Use Case Flows]()
+* [User Interface Mockups]()
+* [CRC Cards]()
+* [Java Docs]()
