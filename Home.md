@@ -30,9 +30,7 @@
 
 * [Project Board](https://github.com/orgs/CMPUT301W23T28/projects/2)
 * [UML]()
-* [Story Board Use Case Flows](
-<img width="3521" alt="301 story sequence 2 0 (Copy)" src="https://user-images.githubusercontent.com/68474810/229573788-3396ed54-b43c-4a74-b84e-499973421f03.png">
-)
-* [User Interface Mockups](<img width="3977" alt="301 mockups (2)-min" src="https://user-images.githubusercontent.com/68474810/229573446-0d44fbb3-9289-4373-a946-1b1076f0591e.png">)
+* [Story Board Use Case Flows](https://github.com/CMPUT301W23T28/QR-Quest/wiki/Story-Board-Use-Case-Flows-3.0)
+* [User Interface Mockups](https://github.com/CMPUT301W23T28/QR-Quest/wiki/User-Interface-Mockups-3.0)
 * [CRC Cards]()
 * [Java Docs]()
