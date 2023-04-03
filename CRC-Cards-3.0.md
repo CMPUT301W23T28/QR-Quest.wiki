@@ -9,7 +9,7 @@
 ![Final CRC-09](https://user-images.githubusercontent.com/94328950/229585215-41fd9371-31c6-4ac4-a1a2-316b1ddc0b68.png)
 ![Final CRC-10](https://user-images.githubusercontent.com/94328950/229585227-39942190-7b6d-4ec2-b56d-9ebd82f0a839.png)
 ![Final CRC-11](https://user-images.githubusercontent.com/94328950/229585242-627f48a8-88b9-4bfe-acb2-20e00651cd00.png)
-![Final CRC-2-12](https://user-images.githubusercontent.com/94328950/229614435-75181477-6e43-48e4-aebe-ccb3d9cc2a04.png)
+![Final CRC-12](https://user-images.githubusercontent.com/94328950/229614933-fd97e5ac-b93d-44b2-b825-0eb8e7fbd5f3.png)
 ![Final CRC-2-13](https://user-images.githubusercontent.com/94328950/229614460-f9957ed9-7e23-4344-90fb-d90adf3593d4.png)
 
 
