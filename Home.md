@@ -35,6 +35,6 @@
 * [CRC Cards](https://github.com/CMPUT301W23T28/QR-Quest/wiki/CRC-Cards-3.0)
 * [Java Docs]()
 
-<br/><br/>
+
 
 [References Used](https://github.com/CMPUT301W23T28/QR-Quest/wiki/References)
