@@ -1,1 +1,1 @@
-<img width="3521" alt="301 story sequence 2 0 (Copy)" src="https://user-images.githubusercontent.com/68474810/229574579-b5a35f3e-c46c-4ecd-85ef-036b2262fff7.png">
+<img width="3977" alt="301 mockups (2)-min" src="https://user-images.githubusercontent.com/68474810/229581854-1fa3c05d-88f5-485a-94e1-bfa697cf9cf8.png">
